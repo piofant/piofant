@@ -2,7 +2,7 @@
 
 Пишу LLM-агентов на Python: агентный цикл, память, RAG, MCP — и контур качества вокруг них: голденсеты, LLM-as-a-judge, офлайн-эвалы, автотюн промптов.
 
-[English](https://github.com/piofant) · [Сайт](https://piofant.github.io) · [Резюме](https://piofant.github.io/cv/?a=1) · [Telegram](https://t.me/piodao) · [LinkedIn](https://www.linkedin.com/in/lutsenko-vladimir)
+[English](https://github.com/piofant) · [Сайт](https://piofant.github.io) · [Резюме](https://piofant.github.io/cv/engineer?utm_source=github) · [Telegram](https://t.me/piodao) · [LinkedIn](https://www.linkedin.com/in/lutsenko-vladimir)
 
 #### ⭐ [bb-harness](https://github.com/piofant/bb-harness)
 
