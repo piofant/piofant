@@ -2,7 +2,7 @@
 
 I build LLM agents in Python — agent loop, memory, RAG, MCP — and the quality loop around them: golden sets, LLM-as-a-judge, offline evals, automated prompt tuning.
 
-[Website](https://piofant.github.io) · [CV](https://piofant.github.io/cv/?a=1) · [Telegram](https://t.me/piodao) · [LinkedIn](https://www.linkedin.com/in/lutsenko-vladimir) · [Русская версия](https://github.com/piofant/piofant/blob/main/README.ru.md)
+[Website](https://piofant.github.io) · [CV](https://piofant.github.io/cv/engineer?utm_source=github) · [Telegram](https://t.me/piodao) · [LinkedIn](https://www.linkedin.com/in/lutsenko-vladimir) · [Русская версия](https://github.com/piofant/piofant/blob/main/README.ru.md)
 
 #### ⭐ [bb-harness](https://github.com/piofant/bb-harness)
 
