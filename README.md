@@ -4,9 +4,18 @@
 
 [Сайт](https://piofant.github.io) · [Резюме](https://piofant.github.io/cv/?a=1) · [Telegram](https://t.me/piodao) · [LinkedIn](https://www.linkedin.com/in/lutsenko-vladimir)
 
+#### ⭐ [bb-harness](https://github.com/piofant/bb-harness)
+
+Мой рабочий харнесс для агентов Claude Code, Codex и Gemini:
+
+- **Общий слой для моделей**: одни скиллы, MCP-мост (stdio и streamable HTTP, ленивый запуск серверов) и хуки при переходе между моделями
+- **Автопереход Claude → Codex → Gemini** с переносом контекста и очереди
+- **База знаний, которую агенты пополняют сами**: сбор заметок из сессий, сводчик в карточки с проверками качества, поиск, хук-подсказка
+- **Инструкции агентам**: пайплайн spec → code → review → tests → e2e, независимое ревью, тестовая лестница
+- **8 плагинов bb и серверная обвязка**: systemd, защита от OOM, сторож в Telegram, шифрованные бэкапы
+
 #### Проекты
 
-- [**bb-harness**](https://github.com/piofant/bb-harness) — харнесс для агентов Claude Code / Codex: плагины, MCP, инструкции, база знаний, которую агенты пополняют сами
 - [**skills**](https://github.com/piofant/skills) — скиллы для Claude Code и Codex: ресёрч, autoresearch, сборка презентаций
 - [**diploma-skills**](https://github.com/piofant/diploma-skills) — 3 скилла для агентов под ВКР; autoresearch-петля против ИИ-детектора: 25,5% → 0%
 - [**pupa**](https://github.com/piofant/pupa) — агент-афиша: собирает события из Telegram-каналов и учится на реакциях
