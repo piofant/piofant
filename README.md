@@ -9,10 +9,10 @@ I build LLM agents in Python — agent loop, memory, RAG, MCP — and the qualit
 My daily harness for Claude Code, Codex and Gemini agents:
 
 - **Shared layer across models**: one set of skills, an MCP bridge (stdio and streamable HTTP, lazy server start) and hooks that carry over when switching models
-- **Automatic fallback Claude → Codex → Gemini** that carries over context and the message queue
+- **Automatic fallback Claude → Codex → Gemini and back** that carries over context and the message queue
 - **A knowledge base the agents maintain themselves**: notes collected from sessions, a summarizer that turns them into cards with quality checks, search, a hint hook
 - **Agent instructions**: spec → code → review → tests → e2e pipeline, independent review, a testing ladder
-- **8 bb plugins and server tooling**: systemd, OOM protection, a Telegram watchdog, encrypted backups
+- **17 bb plugins and server tooling**: systemd, OOM protection, a Telegram watchdog, encrypted backups
 
 #### Projects
 
